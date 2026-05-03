@@ -40,3 +40,10 @@ path = "fuzz_targets/parse_sql.rs"
 test = false
 doc = false
 bench = false
+
+[[bin]]
+name = "parse_expr"
+path = "fuzz_targets/parse_expr.rs"
+test = false
+doc = false
+bench = false
